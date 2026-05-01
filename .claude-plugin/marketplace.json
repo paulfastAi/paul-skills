@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "paul-skills",
+  "version": "1.0.0",
+  "description": "Pauls persönliche Sammlung von Claude Code Skills für Web-Entwicklung, AI Automation und Freelance-Projekte",
+  "owner": {
+    "name": "Paul Fast",
+    "email": "p.fast@craidon.com"
+  },
+  "plugins": [
+    {
+      "name": "website-tools",
+      "description": "Website-Entwicklung: UI/UX Audit, SEO Analyse, Accessibility-Prüfung. Nutze dieses Plugin wenn du Websites baust, optimierst oder auditierst.",
+      "source": "./plugins/website-tools",
+      "category": "development",
+      "version": "1.0.0"
+    },
+    {
+      "name": "dev-workflow",
+      "description": "Entwicklungs-Workflows: Projekt-Setup, Code-Standards, Architektur-Patterns. Für neue Projekte und konsistente Entwicklungspraktiken.",
+      "source": "./plugins/dev-workflow",
+      "category": "development",
+      "version": "1.0.0"
+    }
+  ]
+}
